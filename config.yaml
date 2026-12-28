@@ -1,0 +1,16 @@
+####
+# Main site config
+base_url: "shaniber.net"
+title: "shaniber.net"
+style: "2000-modren"
+
+#### 
+# Page Defaults
+default_author: "shane doucette"
+default_description: "This used to be 'adventures in game programming' but now it is just for whatever."
+default_page_title: "main"
+default_meta_image: "i/images/monkey4.png"
+default_meta_image_alt: "Look, it's a silly monkey."
+default_meta_image_type: "image/png"
+default_meta_image_width: "769"
+default_meta_image_height: "796"
