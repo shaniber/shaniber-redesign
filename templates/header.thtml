@@ -1,0 +1,19 @@
+    <body>
+        <header>
+            <h1>s&nbsp;h&nbsp;a&nbsp;n&nbsp;i&nbsp;b&nbsp;e&nbsp;r&nbsp;.&nbsp;n&nbsp;e&nbsp;t</h1>
+            <h2>Adventures in "Development"</h2>
+            <nav>
+                <input type="checkbox" id="toggle" />
+                <label for="toggle" class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                <ul class="menu">
+                    <li><a href="/">home</a></li>
+                    <li><a href="about.html">about me</a></li>
+                    <li><a href="p/">projects</a></li>
+                    <li><a href="b/">bookmarks</a></li>
+                </ul>
+            </nav>
+        </header>

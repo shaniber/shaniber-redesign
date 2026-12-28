@@ -1,0 +1,38 @@
+        <footer>
+            <div class="daFooter">
+                <section class="contactAndSocial">
+                    <h2>Wanna Talk?</h2>
+                    <p>Questions? Concerns? Just wanna blab?<br/>  Send me an email at <em>hello «at» shaniber «dot» net</em>.</p>
+                    <ul class="footerSocial">
+                        <li><a href="https://mstdn.ca/@shaniber"><i class="fa-brands fa-mastodon"></i> <span>Mastodon</span></a></li>
+                        <li><a href="https://bsky.app/profile/shaniber.bsky.social"><i class="fa-brands fa-bluesky"></i> <span>bsky</span></a></li>
+                        <li><a href="https://github.com/shaniber"><i class="fa-brands fa-github"></i> <span>GitHub</span></a></li>
+                        <li><a href="https://instagram.com/shaniber"><i class="fa-brands fa-instagram"></i> <span>Instagram</span></a></li>
+                        <li><a href="https://linkedin.com/in/shanedoucette/"><i class="fa-brands fa-linkedin"></i> <span>LinkedIn</span></a></li>
+                    </ul>
+                </section>
+                <section class="daLinks">
+                    <h2>Site Nav</h2>
+                    <ul>
+                        <li><a href="/">home</a></li>
+                        <li><a href="about.html">about me</a></li>
+                        <li><a href="projects.html">projects</a></li>
+                        <li><a href="bookmarks.html">bookmarks</a></li>
+                    </ul>
+                </section>
+                <section class="daLinks">
+                    <h2>Me Around The Web</h2>
+                    <ul>
+                        <li><a href="https://doucette.org">doucette.org</a></li>
+                        <li><a href="https://tauntedechoes.com">tauntedechoes</a></li>
+                        <li><a href="https://shaniber.net/TIL">Today I Learned</a></li>
+                    </ul>
+                </section>
+            </div>
+            <hr>
+                <p class="footerStuff">Except where noted, the content on this page and the pages within this site is &copy;2000-{{year}} Shane Doucette.  All other material is &copy; its respective owners.  All Rights Reserved.</p>
+                <p class="footerBlurb">The cheese is here... fear the cheese!!! :: <a href="smiling-kitten.html">😻</a></p>
+        </footer>
+    </body>
+</html>
+
