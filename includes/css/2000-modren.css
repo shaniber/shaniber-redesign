@@ -1,0 +1,402 @@
+/***
+ * General styles.
+ */
+* {
+    box-sizing:         border-box;
+    margin:             0;
+    padding:            0;
+    font-family:        Verdana, Helvetica, sans-serif;
+}
+
+body {
+    font-size:          100%;
+    background:         #8A8A8A;
+}   
+
+@media screen and (max-width: 980px) {
+    body {
+        font-size:      125%;
+    }
+}
+
+h1,h2,h3,h4,h5,h6 {
+    padding:            0;
+    border:             0;
+    margin:             0;
+}
+
+ul,li {
+    padding:            0;
+    border:             0;
+    margin:             0;
+}
+
+sup {
+    font-size:          50%;
+    vertical-align:     super;
+}
+
+/***
+ * Header section.
+ */
+header {
+    text-align:         center;
+    background-color:   #009999;
+    width:              75%;
+    max-width:          80rem;
+    padding:            0;
+    border:             2px solid #333333;
+    margin:             1rem auto;
+}
+
+header h1 {
+    font-size:          267%;
+    padding:            0.5rem 0.3rem 0.3rem 0.3rem;
+    color:              #002C2C;
+    text-shadow:        1px 1px 0 #46B3B3;
+}
+
+header h2 {
+    padding:            0.3rem;
+    color:              #002C2C;
+    text-shadow:        1px 1px 0 #46B3B3;
+}
+
+/* responsive header section */
+@media screen and (max-width: 980px) {
+    header {
+        width:          95%;
+    }
+
+    header h1 {
+        font-size:      200%;
+    }
+
+    header h2 {
+        font-size:      125%;
+    }
+}
+
+/***
+ * Navigation section.
+ */
+
+nav {
+    margin-top:         1rem;
+    padding:            1rem;
+    background-color:   #333333;
+    color:              #D3D3D3;
+    display:            flex;
+    justify-content:    space-between;
+    align-items:        center;
+    flex-wrap:          wrap;
+    font-size:          117%;
+    position:           relative;
+}
+
+.logo {
+    font-size:          2rem;
+    font-weight:        700;
+}
+
+/* Hamburger */
+#toggle {
+    display:            none;
+}
+
+.hamburger {
+    display:            none;
+    flex-direction:     column;
+    cursor:             pointer;
+    gap:                .3rem;
+}
+
+.hamburger span {
+    height:             3px;
+    width:              25px;
+    background:         #D3D3D3;
+    border-radius:      3px;
+}
+
+/* menu */
+.menu {
+    padding:            0;
+    margin:             0;
+    display:            flex;
+    list-style:         none;
+    gap:                2.5rem;
+    transition:         all 0.3s ease;
+}
+
+.menu li {
+    position:           relative;
+}
+
+.menu li a {
+    text-decoration:    none;
+    color:              #D3D3D3;
+    font-weight:        500;
+    padding:            0.5rem;
+    transition:         0.3s;
+}
+
+.menu li a:hover {
+    color:              #FFFFFF;
+}
+
+/* sub-menu dropdown */
+.menu li ul {
+    position:           absolute;
+    top:                100%;
+    left:               0;
+    background-color:   #333333;
+    display:            none;
+    list-style:         none;
+    border-radius:      6px;
+    box-shadow:         0 8px 16px rgba(0, 0, 0, 0.8);
+    min-width:          160px;
+}
+
+.menu li:hover ul {
+    display:            block;
+}
+
+.menu li ul li a {
+    display:            block;
+}
+
+/* round the top corners of the first sub-menu item. */
+.menu li ul li:first-child a {
+    border-radius:      6px 6px 0 0;
+}
+
+/* round the bottom corners of the last sub-menu item. */
+.menu li ul li:last-child a {
+    border-radius:      0 0 6px 6px;
+}
+
+.menu li ul li a:hover {
+    background-color:   #003939;
+}
+
+/* responsive menu. */
+@media screen and (max-width: 980px) {
+    .hamburger {
+        display:        flex;
+    }
+
+    .menu {
+        width:          100%;
+        flex-direction: column;
+        max-height:     0;
+        overflow:       hidden;
+    }
+
+    .menu li {
+        width:          100%; 
+    }
+
+    .menu li ul {
+        position:       static;
+        box-shadow:     none;
+    }
+
+    #toggle:checked + .hamburger + .menu {
+        max-height:     1000px;
+        margin-top:     2rem;
+    }
+}
+
+/***
+ * Main section.
+ */ 
+main {
+    margin:             1rem auto;
+    padding:            1rem;
+    background-color:   #FAFBFA;
+    width:              75%;
+    max-width:          80rem;
+    border:             2px solid #333333;
+}
+
+main h1, main h2, main h3, main h4 {
+    /*
+    margin:             2rem;
+    margin:             2rem 0 .55555rem 2rem;
+    */
+    margin:             0 0 1rem 0 ;
+}
+
+main p {
+    text-align:         justify;
+    text-align-last:    left;
+    margin:             0 0 1rem 0 ;
+}
+
+main p:last-child {
+    margin:             0;
+}
+
+main a:link {
+    color:              #008181;
+}
+
+main a:visited {
+    color:              #003333;
+}
+
+main dl {
+    text-align:         justify;
+    margin-left:        1rem;
+    margin-bottom:      1rem;
+}
+
+main dl dd {
+    margin-left:        2rem;
+}
+
+/* responsive main */
+@media screen and (max-width: 980px) {
+    main {
+        width:          95%;
+    }
+}
+
+/***
+ * Footer section.
+ */
+footer {
+    background-color:   #333333;
+    width:              75%;
+    max-width:          80rem;
+    border:             2px solid #333333;
+    padding-top:        .3rem;
+    margin:             1rem auto;
+    margin-bottom:      1rem;
+}
+
+footer hr {
+    padding:            0;
+    border:             none;
+    border-top:         1px dotted #DDDDDD;
+    margin:             1rem;
+}
+
+footer .daFooter {
+    padding:            0;
+    border:             0;
+    margin:             0;
+    display:            flex;
+    flex-wrap:          wrap;
+    gap:                clamp(1.5rem, 4vw, 3rem);
+}
+
+footer .daFooter h2 {
+    padding-bottom:     0.2rem;
+    margin-top:         1.0rem;
+    color:              #DDDDDD;
+    font-size:          110%;
+}
+
+footer .daFooter section:first-child {
+    width:              100%;
+    padding-left:       1.0rem;
+}
+
+footer ul {
+    list-style:         none;
+    font-size:          90%;
+}
+
+footer a {
+    text-decoration:    none;
+    color:              #DDDDDD;
+}
+
+footer a:hover {
+    color:              #FFFFFF;
+}
+
+footer p {
+    text-align:         justify;
+    margin-top:         0;
+    color:              #DDDDDD;
+    font-size:          90%;
+}
+
+footer .daLinks {
+    flex-grow:          0;
+}
+
+p.footerStuff {
+    font-size:          85%;
+    text-align:         center;
+    margin:             0 auto;
+}
+
+footer p.footerBlurb {
+    font-size:          67%;
+    text-align:         center;
+    margin:             1.0rem 0;
+    font-style:         italic;
+}
+
+footer p.footerBlurb a {
+    font-style:         normal;
+}
+
+footerMenu ul {
+    flex-grow:          0;
+}
+
+.footerMenu li {
+    display:            inline;
+    margin-right:       0.5rem;
+}
+
+.footerSocial {
+    text-align:         center;
+    white-space:        nowrap;
+}
+
+footerSocial {
+    text-align:         center;
+    white-space:        nowrap;
+}
+
+.footerSocial li {
+    display:            inline;
+    margin:             0 min(1rem, 2vw);
+}
+
+.footerSocial a {
+    position:           relative;
+    color:              #DDDDDD;
+}
+
+.footerSocial i {
+    font-size:          1.5rem;
+}
+
+.footerSocial span {
+    position:           absolute;
+    left:               -999rem;
+}
+
+.contactAndSocial {
+    width:              25%;
+    min-width:          18rem;
+    max-width:          24rem;
+}
+
+/* responsive footer section */
+@media screen and (max-width: 980px) {
+    footer .daLinks {
+        margin-left:    1.0rem;
+    }
+}
+@media screen and (max-width: 980px) {
+    footer {
+        width:          95%;
+    }
+}
