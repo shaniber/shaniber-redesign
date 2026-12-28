@@ -1,0 +1,38 @@
+<h3>bookmarks</h3>
+<p>Yeah, it's my bookmarks page, so I don't have to go digging elsewhere. Shut up, I'm old. </p>
+
+<h4>Auctions</h4>
+<dl>
+    <dt><a href="https://www.bodnarusauctioneering.ca/">Bodnarus Auctioneering</a></dt>
+    <dt><a href="https://pbrauctions.com/auctions/">PBR Auctions</a></dt>
+    <dt><a href="https://www.mcdougallbay.com/">McDougall Auctions</a></dt>
+    <dt><a href="https://www.sasksurplus.ca/">Sask Surplus</a></dt>
+    <dt><a href="https://www.gcsurplus.ca/mn-eng.cfm?snc=wfsav&vndsld=0">GC Surplus</a></dt>
+    <dt><a href="https://ca.iaai.com/Search/Search/?keyword=SGI">SGI Auto Auctions</a></dt>
+</dl>
+
+<h4>epub References</h4>
+<dl>
+    <dt><a href="https://manual.softcover.io/book/frontmatter">The Softcover Book</a></dt>
+    <dt><a href="https://vladar.bearblog.dev/latex-for-tabletop/">LaTeX for Tabletop</a></dt>
+</dl>
+
+<h4>Game Dev</h4>
+<dl>
+    <dt><a href="https://defold.com/">Defold Game Engine</a></dt>
+    <dt><a href="https://fabiensanglard.net/ccps/">CPSS, A Capcom CPS-1 SDK</a></dt>
+    <dt><a href="https://github.com/fabiensanglard/cpsb">The Book of CP-System</a></dt>
+</dl>
+
+<h4>Magic the Gathering Stores</h4>
+<dl>
+    <dt><a href="https://www.fusiongamingonline.com">Fusion Gaming (Winnipeg)</a></dt>
+    <dt><a href="https://www.facetofacegames.com/">Face to Face Games (Toronto/Montreal)</a></dt>
+    <dt><a href="https://www.raincity.games/">Rain City Games (Vancouver)</a></dt>
+</dl>
+
+<h4>Retro Games</h4>
+<dl>
+    <dt><a href="https://stunts.hu/">The Stunts Racing Portal</a></dt>
+    <dd>A site about the 90s Brøderbund game</dd>
+</dl>
