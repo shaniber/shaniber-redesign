@@ -1,5 +1,9 @@
 # .gitignore
 
+# Keep the `generated` folder, but ignore everything else in it.
+generated/**
+!generated/.gikeep
+
 # macOS file stuff
 ## General
 .DS_Store

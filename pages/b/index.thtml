@@ -1,3 +1,12 @@
+--
+description: "A page of bookmarks"
+page_title: "bookmarks"
+page_image: "i/images/monkey4.png"
+page_image_alt: "Look, it's a silly monkey."
+page_image_type: "image/png"
+page_image_width: "769"
+page_image_height: "796"
+--
 <h3>bookmarks</h3>
 <p>Yeah, it's my bookmarks page, so I don't have to go digging elsewhere. Shut up, I'm old. </p>
 

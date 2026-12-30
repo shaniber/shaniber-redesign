@@ -26,8 +26,8 @@
         <meta property="og:image:width" content="{{page_image_width}}">
         <meta property="og:image:height" content="{{page_image_height}}">
 
-        <link rel="canonical" href="https://{{base_url}}{{current_page}}/">
-        <meta property="og:url" content="https://{{base_url}}{{current_page}}/">
+        <link rel="canonical" href="https://{{base_url}}/{{current_page}}/">
+        <meta property="og:url" content="https://{{base_url}}/{{current_page}}/">
         <meta property="og:site_name" content="{{title}}">
         <meta name="author" content="{{author}}">
     </head>
