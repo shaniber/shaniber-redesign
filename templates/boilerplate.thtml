@@ -8,8 +8,10 @@
         <title>{{title}} :: {{page_title}}</title>
 
         <link rel="stylesheet" href="i/css/{{style}}.css">
-        <!-- font-awesome for their brands icons, for now. -->
-      	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+        <!-- locally hosted font-awesome fonts, just the ones that I need. -->
+      	<link rel="stylesheet" href="i/css/font-awesome.css">
+        <link rel="preload" href="i/webfonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
 
         <meta property="og:title" content="{{title}} :: {{page_title}}">
         <meta name="description" content="{{page_description}}">
