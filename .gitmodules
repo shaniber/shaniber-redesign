@@ -1,0 +1,6 @@
+[submodule "bin/lib/bash-functions-library"]
+	path = bin/lib/bash-functions-library
+	url = git@github.com:shaniber/bash-functions-library.git
+[submodule "bin/lib/parse_yaml"]
+	path = bin/lib/parse_yaml
+	url = git@github.com:shaniber/parse_yaml.git

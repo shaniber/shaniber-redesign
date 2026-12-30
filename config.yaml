@@ -3,6 +3,7 @@
 base_url: "shaniber.net"
 title: "shaniber.net"
 style: "2000-modren"
+backup_number: 5
 
 #### 
 # Page Defaults
